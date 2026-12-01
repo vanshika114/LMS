@@ -196,21 +196,6 @@ The project uses **SQLite** with the following tables:
 
 ---
 
-# 📸 Screenshots
-
-> UI redesign is currently in progress.
-
-Future screenshots will include:
-
-- Dashboard
-- Books Module
-- Members Module
-- Issue Book
-- Return Book
-- Transaction History
-
----
-
 # 🚀 Future Improvements
 
 - Modern responsive UI
